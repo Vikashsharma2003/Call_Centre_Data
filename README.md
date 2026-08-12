@@ -4,7 +4,7 @@ An interactive Excel/Power BI-style dashboard analyzing 1,000 call centre intera
 
 **Data as of:** 11 Aug 2026
 
-![Dashboard](Call_Centre_data/Screenshot/Dashbaord.png)
+![Dashboard](Call_Centre_data/Screenshot/Dashboard.png)
 
 ---
 
