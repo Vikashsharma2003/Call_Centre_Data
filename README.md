@@ -4,7 +4,7 @@ An interactive Excel/Power BI-style dashboard analyzing 1,000 call centre intera
 
 **Data as of:** 11 Aug 2026
 
-![Dashboard](Call_Centre_data/Screenshot/Dashboard.png)
+![Dashboard](Call_Centre_data/Screenshot/Dashbaord.png)
 
 ---
 
@@ -23,10 +23,12 @@ This dashboard turns raw call centre logs into a single-page report that answers
 ## File Structure
 
 ```
-├── excel-data/
-│   └── Call_centre_data.xlsx      # Full workbook (raw data + dashboard + pivots)
-├── screenshots/
-  └── dashboard.png              # Dashboard preview image
+├── Call_Centre_data/
+│   ├── Excel file/
+│   │   └── Call_centre_data.xlsx
+│   └── Screenshot/
+│       └── Dashboard.png
+└── README.md
 
 ```
 
