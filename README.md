@@ -1,6 +1,6 @@
 # Call Centre Data Dashboard
 
-An interactive Excel/Power BI-style dashboard analyzing 1,000 call centre interactions — call volume, revenue, customer satisfaction, and representative performance.
+An interactive Excel dashboard analyzing 1,000 call centre interactions — call volume, revenue, customer satisfaction, and representative performance.
 
 **Data as of:** 11 Aug 2026
 
